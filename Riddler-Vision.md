@@ -9,7 +9,7 @@ Some of the core building blocks are:
 
 - [**Liquid**](https://shopify.github.io/liquid/) - Safe, customer-facing template language.
 - **[Predicator](https://github.com/riddler/predicator-rb)** - Safe, business user facing boolean predicate engine.
-- **[Statecharts](https://statecharts.github.io/)** - execution of journies. In TypeScript - [XState](https://xstate.js.org/) is used. In Elixir [Statifier](https://github.com/riddler/statifier-ex) is used (Work In Progress).
+- **[Statecharts](https://statecharts.github.io/)** - execution of Journeys. In TypeScript - [XState](https://xstate.js.org/) is used. In Elixir [Statifier](https://github.com/riddler/statifier-ex) is used (Work In Progress).
 
 ## Admin Tool
 
