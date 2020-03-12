@@ -27,7 +27,7 @@ Versioned **ConditionDefinitions**, **ContentBlockDefinitions** and **PathDefini
 
 ## Admin Server
 
-The Admin Server has specifications, is polyglot and has implementations in:
+The Admin Server is a RESTish API and has specifications, is polyglot and has implementations in:
 
 - TypeScript
 - Elixir (coming soon)
